@@ -202,8 +202,9 @@ enum ConfigStore {
       },
 
       "modes": {
-        // Empty by default — nothing is mapped. Add your own bindings, e.g. (uncomment):
+        // Hold Siri to dictate with Fn. Other bindings can be added here.
         "global": {
+          "button.siri": { "action": "repeatKey", "keys": "fn" },
           // "ring.up":     { "action": "keystroke", "keys": "up" },
           // "ring.down":   { "action": "keystroke", "keys": "down" },
           // "button.tv":   { "action": "layerCycle" },

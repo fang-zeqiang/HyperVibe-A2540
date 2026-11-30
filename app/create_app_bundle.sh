@@ -134,22 +134,6 @@ cat > "${APP_BUNDLE}/Contents/Info.plist" <<EOF
 	<string>siriRemote sends AppleScript to apps you bind (e.g. play/pause Apple Music) when the remote's buttons are pressed.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>HyperVibe uses your selected microphone for push-to-talk dictation, transcription, and its live waveform.</string>
-	<!-- Sparkle update policy. Runtime choices are mirrored from config.jsonc; these values provide
-	     secure first-launch defaults before that config has been migrated by the GUI. -->
-	<key>SUFeedURL</key>
-	<string>https://raw.githubusercontent.com/HOLODATA-COM/SiriRemoteForge/main/appcast.xml</string>
-	<key>SUPublicEDKey</key>
-	<string>soFRqtCkorMRWAPsLRxn3ZE7vaihfpjYFH+4kXmc/Hk=</string>
-	<key>SUEnableAutomaticChecks</key>
-	<true/>
-	<key>SUAllowsAutomaticUpdates</key>
-	<true/>
-	<key>SUAutomaticallyUpdate</key>
-	<true/>
-	<key>SUScheduledCheckInterval</key>
-	<integer>86400</integer>
-	<key>SUVerifyUpdateBeforeExtraction</key>
-	<true/>
 </dict>
 </plist>
 EOF

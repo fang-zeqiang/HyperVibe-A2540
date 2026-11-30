@@ -139,15 +139,8 @@
 
   "modes": {
     "global": {
-      // Side voice (Siri) button → right-side modifier chord (hyperkey) to bind in your app:
-      "button.siri":  { "action": "keystroke", "keys": "rctrl+rcmd+ropt" },
-      // Double-tap the Siri button → Enter (the single hyperkey above still fires on the 1st tap):
-      "button.siri.double": { "action": "keystroke", "keys": "enter" },
-      // Triple-tap the Siri button → Escape. Only the deepest count reached fires, so this never
-      // also emits the double or the single. The one cost: binding a triple means THIS key's
-      // double must wait one doubleTapWindow to see whether a 3rd tap is coming. No other key is
-      // affected, and the plain tap is never delayed.
-      "button.siri.triple": { "action": "keystroke", "keys": "escape" },
+      // Hold the side button to hold Fn for Wispr Flow; release it to finish dictation.
+      "button.siri": { "action": "repeatKey", "keys": "fn" },
       // Top-right Power button → dim all displays to minimum; any button/touch restores to max
       // (Brightness.restoreIfDimmed). The Mac stays awake and remote-controllable (not display sleep).
       "button.power": { "action": "brightness", "value": 0.0 },
